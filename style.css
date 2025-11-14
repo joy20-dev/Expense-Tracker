@@ -1,0 +1,209 @@
+/* Body & Container */
+body {
+    background: linear-gradient(135deg, #a4508b, #5f0a87);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    font-family: 'Poppins', sans-serif;
+    color: #2d3436;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px; /* corrected from 1200% */
+    border-radius: 13px;
+    padding: 2rem;
+    background-color: #f1f3f6;
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+}
+
+/* Headings */
+h1, h2, h3 {
+    font-weight: 600;
+    letter-spacing: -0.5px;
+    margin-bottom: 20px;
+}
+
+h1 { text-align: center; font-size: 2.2rem; color: #1f1f1f; }
+h2 { text-align: center; font-size: 1.5rem; color: #1f1f1f; }
+
+/* Balance Container */
+.balance-container {
+    text-align: center;
+    padding: 30px;
+    background: linear-gradient(135deg, #a36591, #6f1797);
+    border-radius: 12px;
+    margin-bottom: 35px;
+    color: white;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+.balance-container h1 {
+    font-size: 3rem;
+    margin: 10px 0;
+}
+
+/* Income & Expense */
+.income-expense {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.income-container, .expense-container {
+    background-color: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: center;
+}
+
+.income-container:hover, .expense-container:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.2);
+}
+
+.income-container h2, .expense-container h2 {
+    color:#f9fcf9;
+    font-size: 1.2rem;
+    background-color: hsl(281, 86%, 28%);
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.income-container p, .expense-container p {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #2d3436;
+}
+
+/* Main Layout */
+.main-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+}
+
+/* Transaction List */
+.transaction-container {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+#transaction-list {
+    list-style: none;
+    max-height: 300px;
+    overflow-y: auto;
+    padding-right: 5px;
+}
+
+#transaction-list li {
+    padding: 10px 12px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    font-weight: 500;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: background 0.2s ease;
+}
+
+#transaction-list li.positive {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+#transaction-list li.negative {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+.transactions h3{
+    color:#f9fcf9;
+    font-size: 1.2rem;
+    background-color: hsl(281, 86%, 28%);
+    padding: 10px;
+    border-radius: 10px;
+}
+
+/* Form */
+.form-container {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+.form-container h3{
+    color:#f9fcf9;
+    font-size: 1.2rem;
+    background-color: hsl(281, 86%, 28%);
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+
+.form-group input {
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+.form-group input:focus {
+    border-color: #6f1797;
+}
+
+button#add-btn {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    background-color: #6f1797;
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button#add-btn:hover {
+    background-color: #a36591;
+    transform:translateY(2px);
+}
+
+button#reset-btn{
+    margin-top: 10px;
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    background-color: #b54b50;
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button#reset-btn:hover{
+    background-color: #c35e7f;
+    transform:translateY(2px);
+
+}
